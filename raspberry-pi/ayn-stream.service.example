@@ -1,0 +1,19 @@
+[Unit]
+Description=Ayn streaming prototype (review and configure before use)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_USER
+WorkingDirectory=/absolute/path/to/YOUR_REPO/raspberry-pi
+ExecStart=/usr/bin/python3 /absolute/path/to/YOUR_REPO/raspberry-pi/Halloooo.py
+SupplementaryGroups=dialout
+Environment=PYTHONUNBUFFERED=1
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

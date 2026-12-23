@@ -1,0 +1,6 @@
+AST syntax parsing only; no imports or application execution.
+archive/ayn_service.py: PASS
+raspberry-pi/Halloooo.py: PASS
+tools/windows-viewer/stream_code.py: PASS
+raspberry-pi/recording/elderly_monitor_fixed.py: PASS
+archive/recording-original/elderly_monitor_fixed.py: PASS

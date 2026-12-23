@@ -1,0 +1,13 @@
+{
+  "source_artifact": "AYN/integrates/build/esp32.esp32.esp32/build.options.json",
+  "historical_core_version": "3.3.7",
+  "board": "esp32:esp32:esp32",
+  "flash_size": "4MB",
+  "cpu_mhz": 240,
+  "flash_frequency_mhz": 80,
+  "flash_mode": "qio",
+  "psram": "disabled",
+  "partition_scheme": "default",
+  "review_core_version": "3.3.12",
+  "note": "Extracted build-relevant settings only; machine paths and upload/erase options omitted. Old output is not proof of reproducibility of the selected source. No upload or erase performed."
+}

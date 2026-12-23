@@ -1,0 +1,557 @@
+[
+  {
+    "source": "AYN/Break.docx",
+    "size": 16470,
+    "sha256": "458f1827463b7a48761db7871ef2d8117044e91017b6f3b0568d8bce96823168",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "AYN/integrates/backup 2.txt",
+    "size": 13335,
+    "sha256": "7578b8175c1e704137f2c47c6c1c83115785e363f9d4e0b2df58df40319e32bc",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "AYN/integrates/backup 3.txt",
+    "size": 16892,
+    "sha256": "a82131b6d47b37b4eb213a385d058ae9e68996021be628070b262a18e6b0309d",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "AYN/integrates/backup.txt",
+    "size": 8726,
+    "sha256": "44b75287639fc3d6caa85bfddc253d8e0ace76cf5a5705c6375928c65a6b5bee",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/boot_app0.bin",
+    "size": 8192,
+    "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/build.options.json",
+    "size": 764,
+    "sha256": "046166deacacae1613e9be8f5c302c6369ee37b079fc39384b1fed5578702451",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/flash_args",
+    "size": 187,
+    "sha256": "206c2b8fc9a3d3e66640277c6c59c1cc0b70afd6fe37c5a7f6ef979ee8b2bf17",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.bin",
+    "size": 1127040,
+    "sha256": "f7d685d4e405eb0e2604db95234a032cc962cbc48e5b05b80d61fe4444e0b4ab",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.bootloader.bin",
+    "size": 25024,
+    "sha256": "408b544675fdea85800043f25da7fc533832d6280602e357f5e484d9754259bd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.elf",
+    "size": 15495440,
+    "sha256": "f21ae29d32e8cfd71fcf23b897b34d228ebdd4ed837cdb1049645af3743aafff",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.map",
+    "size": 15755466,
+    "sha256": "9f93ce126d18a67734f314a56388a3a5bce91d4496fcaf91341a60b02a641b47",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.merged.bin",
+    "size": 4194304,
+    "sha256": "1326f4a29bd531e08cd43344d07de2efd4ef8b69d2dd0b09dab7500146e76360",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/integrates.ino.partitions.bin",
+    "size": 3072,
+    "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/partitions.csv",
+    "size": 305,
+    "sha256": "2683fd26b661bc909dcb8a9f05723d36c4000f9396995941a278fda409b753f7",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/build/esp32.esp32.esp32/sdkconfig",
+    "size": 110991,
+    "sha256": "5f32c8f3c487f4f74f6de635cd9690bd04aec901b1429fd8fa86f626b422accd",
+    "destinations": [],
+    "decision": "Generated output; excluded (hardware PDFs rescued separately)."
+  },
+  {
+    "source": "AYN/integrates/integrates.ino",
+    "size": 18417,
+    "sha256": "7a872bac63db631231a7f3130f1d63e81cb8ccbcb0c8199b0f52d997cbb07d7a",
+    "destinations": [
+      "examples/integrates/integrates.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/integrates/webPage.h",
+    "size": 5114,
+    "sha256": "7f78e0395fbe0b58c1ac7df1b6b9f8ecde17aa7e8cac1a7e8d65d2c2df817c9c",
+    "destinations": [
+      "firmware/AYN_Merged/webPage.h",
+      "examples/integrates/webPage.h",
+      "archive/smart_stand_fixed/webPage.h"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/integrates/webPage_realweb.html",
+    "size": 5032,
+    "sha256": "f46ba832caac4ecba040b048f88d81f76a6dcf2d3f9867aab13966a44a0f1617",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "AYN/Integrating_codes/test_button_buzzer_interrupy/test_button_buzzer_interrupy.ino",
+    "size": 3456,
+    "sha256": "03db01977784e3c478024cced64844d7e46d0139fd3ee17cdab1453267d7885a",
+    "destinations": [
+      "examples/Integrating_codes/test_button_buzzer_interrupy/test_button_buzzer_interrupy.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/Integrating_codes/test_firestore_oled/test_firestore_oled.ino",
+    "size": 2999,
+    "sha256": "897b81f9c68179dd2fb89f0f090b155ac0a1885d0eda2b3a19bb8082685c1be7",
+    "destinations": [
+      "examples/Integrating_codes/test_firestore_oled/test_firestore_oled.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/list_all_caregivers/list_all_caregivers.ino",
+    "size": 3703,
+    "sha256": "5b9b330ea659763c17b819a39e277aa1a948917150d33afdb310c4f6055bb028",
+    "destinations": [
+      "examples/list_all_caregivers/list_all_caregivers.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test code.txt",
+    "size": 13443,
+    "sha256": "9c7d921ae67dc114958ecf67477c89d3e73b400f133379e164407a73308ddd8b",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "AYN/test_button_buzzer_interrupy/test_button_buzzer_interrupy.ino",
+    "size": 3194,
+    "sha256": "e54404e842a2c34929458e91727570dbb162906b9c4047477c880c3ed40b9b24",
+    "destinations": [
+      "examples/test_button_buzzer_interrupy/test_button_buzzer_interrupy.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test_firestore_oled/test_firestore_oled.ino",
+    "size": 2999,
+    "sha256": "897b81f9c68179dd2fb89f0f090b155ac0a1885d0eda2b3a19bb8082685c1be7",
+    "destinations": [
+      "examples/test_firestore_oled/test_firestore_oled.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test_gps/test_gps.ino",
+    "size": 17654,
+    "sha256": "4c3afc43376a485b191fab9af9bef51bc2c5963678dd369059483a65877c40b7",
+    "destinations": [
+      "examples/test_gps/test_gps.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test_oled-DB/test_oled-DB.ino",
+    "size": 2325,
+    "sha256": "260d595aa5fed5ea4dce48ad3a9f3b71df4437648abdf9b64acfd919f79208e5",
+    "destinations": [
+      "examples/test_oled-DB/test_oled-DB.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test_oled_screen/test_oled_screen.ino",
+    "size": 2426,
+    "sha256": "3afba9cc01cf390010d0a9a61ad172b2abb4abaa95c42d123812175c8cdb7bde",
+    "destinations": [
+      "examples/test_oled_screen/test_oled_screen.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "AYN/test_speakers_and_mic/test_speakers_and_mic.ino",
+    "size": 3217,
+    "sha256": "4f5311b75944c8466e420dfb622fa4ec8fed6c4e7bd1105dcaf341be3baac647",
+    "destinations": [
+      "examples/test_speakers_and_mic/test_speakers_and_mic.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/A76XX_Series_AT_Command_Manual_V1.09 (1).pdf",
+    "size": 3958240,
+    "sha256": "dc889330244bb3c5b15c00a260cccadae7b512e9bb8582db5e0edea939f934d4",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder/A76XX_Series_AT_Command_Manual_V1.09.pdf",
+    "size": 3958240,
+    "sha256": "dc889330244bb3c5b15c00a260cccadae7b512e9bb8582db5e0edea939f934d4",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder/ayn (1).service",
+    "size": 315,
+    "sha256": "0fc0fa9d07e229e9e5b5f38a488a7c076d54621080d5d03dc15b790af503ea05",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/ayn-service.service",
+    "size": 627,
+    "sha256": "980217e0b60fc8aa02ea1aa503d9f400bc3617f7e05ebdc54bf52c4c74201d58",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/ayn.ipynb",
+    "size": 84787,
+    "sha256": "36049ea49f772b291662f5f185b4acd42a17005e0e221690d2a40f601ef8a131",
+    "destinations": [
+      "research/ayn.ipynb"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/ayn.service",
+    "size": 364,
+    "sha256": "c2c9f32a6dec6bc409ea746ff950b519cba3cc2409b6d86f386ed0bed997258e",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/AYN_Merged.ino",
+    "size": 48058,
+    "sha256": "e498ceef9e574796af03293e47ec0d47be4b3b5e8ea98bec39312ba75bd943b8",
+    "destinations": [
+      "firmware/AYN_Merged/AYN_Merged.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/ayn_service.py",
+    "size": 14473,
+    "sha256": "1eddba2d53db9c247d8f08082a0a9b0a07c1e2561284a7ba7614dbf8820cec28",
+    "destinations": [
+      "archive/ayn_service.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/DOCUMENTATION.md",
+    "size": 10608,
+    "sha256": "d10d9167a2a4758a315e6cdaf532a40d3855840a40ffd2a9012d9299364f11e3",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/elderly_monitor_fixed (1).py",
+    "size": 14389,
+    "sha256": "ce52a2b6d2909205c8f3610872a9cd0c7bc7b975e712e5563f4bc069cd7d3248",
+    "destinations": [
+      "raspberry-pi/recording/elderly_monitor_fixed.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/elderly_monitor_fixed.py",
+    "size": 15886,
+    "sha256": "07317fb9694183021523ca31501723515c27f7716b470ce3aac7a11c74a720c0",
+    "destinations": [
+      "archive/recording-original/elderly_monitor_fixed.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/firebase_esp_guide.md",
+    "size": 8429,
+    "sha256": "c3fa5d6eda05b333ef9f0f029d906c8eda73281d6319505f2899b79cc0bc7818",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/gps_tracker (1).ino",
+    "size": 15394,
+    "sha256": "cf69cb8f9919aff134d8a326bcc4bd5d9751277745b115542b6910ea3f544f50",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/gps_tracker (2).ino",
+    "size": 15560,
+    "sha256": "25cf2dfc80e168ae901d5065ce0f6277d0b2d0b8ca0d76bb118db958fd6b8a20",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/gps_tracker.ino",
+    "size": 14700,
+    "sha256": "75e48f7c767976ab0ca1044f6fde3cfe5bb552ed492cf172bd28ab33915c4c44",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/gps_tracker_fixed (1).ino",
+    "size": 16286,
+    "sha256": "b9946d789c11c64c6eedff4dffb6b4e1937a7e0dd453f77ac9c7feaa1408abb9",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/gps_tracker_fixed (2).ino",
+    "size": 17192,
+    "sha256": "47841ee6d75e29c3f500dffb953477b13e6bbd72ddac5325511e033fd862f597",
+    "destinations": [
+      "examples/gps_tracker_fixed/gps_tracker_fixed.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/gps_tracker_fixed.ino",
+    "size": 16349,
+    "sha256": "ba12f1a369f844cff3eee5ebe8d782bf5fa6203f45c1542613a3ffe879577cae",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/Halloooo.py",
+    "size": 13010,
+    "sha256": "bfb229dd7ef7599f9696e9da6140e4c0e6711e32e2f794f7b2a520e563b1c8b6",
+    "destinations": [
+      "raspberry-pi/Halloooo.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder/Halloooo_ESP32.ino",
+    "size": 18500,
+    "sha256": "451b9748bf3dfcf5d1b66c457609db331353d7f766ba5f918ead2d2431df21a6",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/install.sh",
+    "size": 3372,
+    "sha256": "fb5631471dfc1a6801e211033edbb37cd30fe0bdd28d836a60195b154a51af5b",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/integrates.ino",
+    "size": 17545,
+    "sha256": "bb0f4db658d3b98c5e1a82001db7d1c7b0e9eb40c9287a890b4401c62a60b55a",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/last_command",
+    "size": 287,
+    "sha256": "5d076a32b8d2c372f52d58b13a2254d03c3c2f8de5334fc91da262d3db4a3968",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder/New Text Document.txt",
+    "size": 81,
+    "sha256": "97141e9c8d3c336f77ae389398816f2322f6833ab041703cb3c8e556a91e8f45",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "New folder/POD_4679833266.pdf",
+    "size": 23578,
+    "sha256": "32e541d5c37372c8eeba40eaaa67c61392ed68e896e9314056068def546f3e96",
+    "destinations": [],
+    "decision": "Private courier proof of delivery; not a certificate of completion."
+  },
+  {
+    "source": "New folder/rpi-streaming-pipeline.md",
+    "size": 17530,
+    "sha256": "6aeded088cba8a53717082abb5170d937e6ab62fa2a3d241659d09c12a578470",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  },
+  {
+    "source": "New folder/SENIOR PROJECT FR 3.pdf",
+    "size": 1371052,
+    "sha256": "20aa1617a559c8e10c34d5c38de20d7292197121eeeced4dbfe62deb7035d0e8",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder/smart_stand_fixed.ino",
+    "size": 8332,
+    "sha256": "dedf6b7e91508fc40e2913bd76a3b41a9b5991192eb09a960ee8ba7657d3e0ae",
+    "destinations": [
+      "archive/smart_stand_fixed/smart_stand_fixed.ino"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder (2)/connection.pdf",
+    "size": 210565,
+    "sha256": "d2b7d16c152f2a546a67bcca4660ca3e50088e1bbd825916faf3fe178a30ad5a",
+    "destinations": [
+      "hardware/connection.pdf"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "New folder (2)/LILYGO-DEVELOPMENT-BOARDS_10.webp",
+    "size": 56012,
+    "sha256": "442756fd9b0c007ee002b01c8dca24270c153fabc398f9b6ba98ff70dd4c76a6",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/lilygo-ttgo-t-sim7000g-esp32-wrover-with-18650-battery-holder-front-1000x1000.jpg",
+    "size": 113277,
+    "sha256": "c0e4491a1ab487ecaa71e227bb57d9686aad7f0dc9ea7b7bec4da54dcdb3ff65",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/Screenshot 2026-05-06 202702.png",
+    "size": 308661,
+    "sha256": "e7b11a6c637b40ea67dc736b43789f4c63a00b0f49f6ab875bbef245b0053a02",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/Screenshot 2026-05-07 000010.png",
+    "size": 209927,
+    "sha256": "0b55a6595c48f0fecef3c068f17253c7921afb3b72e5365c984b8472c37c668c",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/Screenshot 2026-05-07 000245.png",
+    "size": 428104,
+    "sha256": "ba4dd7f024d7cbdb94c928ca39190cdf11899775d2a2c795a17e61f33eb92d90",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/Screenshot 2026-05-07 000346.png",
+    "size": 1121109,
+    "sha256": "8447dc991ae283a5b9ae22db3e6790d5474940dd556959a85d670c204e136b57",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New folder (2)/Technical Note (Tailscale ) pdf.pdf",
+    "size": 115602,
+    "sha256": "b473e127818270be46bd01bf3117b6446659e55556f5d9192614b613faece86c",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder (2)/Technical Note (Tailscale ).docx",
+    "size": 22017,
+    "sha256": "0f869a1742674d8162a6db077c060537dfd95aae786666ec0273db9f12e34d76",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder (2)/Technical Note (voice calls) pdf.pdf",
+    "size": 115008,
+    "sha256": "bc7debfa74ef48b1bcf54f0729916fc6ae6b53e8718c7cf817698d5d7d58ef79",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder (2)/Technical Note (voice calls).docx",
+    "size": 21351,
+    "sha256": "0da29030941bd504d8040c9dcaf2a5f0098ccc546b4b3b003b6f32d3932b9108",
+    "destinations": [],
+    "decision": "Supporting document or vendor manual; personal/client content or unclear redistribution rights; owner review."
+  },
+  {
+    "source": "New folder (2)/Untitled-1.psd",
+    "size": 17063683,
+    "sha256": "e140b2e14ff4b15ed90b4ec290658a943f75cf9501211149baa781573dd182c2",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "New Text Document (2).txt",
+    "size": 11628,
+    "sha256": "a1ec8a160e92866ac7974636c3dbf79195a2c07251a04ea334c6fd8b7852015d",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "Screenshot 2026-04-26 121148.png",
+    "size": 119648,
+    "sha256": "f123c7dc45d19148da728ed99e19c89df80c7315e528dd4020e9feade44c3123",
+    "destinations": [],
+    "decision": "Deferred media/audio asset; publication rights not established."
+  },
+  {
+    "source": "stream_code.py",
+    "size": 890,
+    "sha256": "0e9fa1986d824a46f48cf4e3ac7ee1d661852175fecd5e767545a6cc8669f4ab",
+    "destinations": [
+      "tools/windows-viewer/stream_code.py"
+    ],
+    "decision": "Included; see destination(s)."
+  },
+  {
+    "source": "test.json",
+    "size": 81,
+    "sha256": "97141e9c8d3c336f77ae389398816f2322f6833ab041703cb3c8e556a91e8f45",
+    "destinations": [],
+    "decision": "Scratch/configuration/backup or duplicated source; may contain private configuration or GPS data; owner review in original."
+  },
+  {
+    "source": "TSSSST.py",
+    "size": 2108,
+    "sha256": "a6e11008209c4dc14ee67e9141451c62055ed490caf1d0b3f1b2c367dc9a211a",
+    "destinations": [],
+    "decision": "Superseded prototype/setup helper; inventoried, not selected. See variant discussion."
+  }
+]

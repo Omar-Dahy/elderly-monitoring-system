@@ -1,0 +1,4 @@
+PASS: selected recording buffer evicts exactly the oldest two entries after 12 synthetic segments; no files created or deleted.
+CONFIRMED ISSUE: late-in-segment fall selects during/after/extra after the fixed wait; the required before segment is omitted. Synthetic time and filenames only.
+CONFIRMED ISSUE: streaming startup returns success and camera_started=True even with simulated exited MediaMTX/publisher processes; no process health check.
+PASS: notebook Python parses after filtering IPython shell commands; no notebook cells, package installers, models, networks, camera or datasets executed.
